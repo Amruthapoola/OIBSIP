@@ -1,0 +1,284 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    overflow:hidden;
+    position:relative;
+}
+
+/* Animated Background */
+body::before{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:#ffffff20;
+    border-radius:50%;
+    top:-100px;
+    left:-100px;
+    animation:float1 8s infinite alternate;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:#ffffff15;
+    border-radius:50%;
+    bottom:-100px;
+    right:-100px;
+    animation:float2 10s infinite alternate;
+}
+
+@keyframes float1{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(50px);
+    }
+}
+
+@keyframes float2{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-60px);
+    }
+}
+
+/* Main Container */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Glass Card */
+.form-box{
+    width:420px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:20px;
+    padding:40px;
+    color:#fff;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heading */
+.form-box h2{
+    text-align:center;
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+.form-box p{
+    text-align:center;
+    color:#eee;
+    margin-bottom:25px;
+}
+
+/* Input Box */
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box input{
+    width:100%;
+    height:50px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    padding-left:45px;
+    padding-right:45px;
+    font-size:16px;
+    background:rgba(255,255,255,.18);
+    color:#fff;
+}
+
+.input-box input::placeholder{
+    color:#eee;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.togglePassword{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+}
+/* Remember Me */
+.remember{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.remember label{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    cursor:pointer;
+}
+
+.remember a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.remember a:hover{
+    text-decoration:underline;
+}
+
+/* Button */
+.btn{
+    width:100%;
+    height:50px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#ffffff;
+    color:#764ba2;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ececec;
+    transform:translateY(-2px);
+}
+
+/* Bottom Link */
+.bottom{
+    text-align:center;
+    margin-top:20px;
+}
+
+.bottom a{
+    color:#fff;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.bottom a:hover{
+    text-decoration:underline;
+}
+
+/* Password Strength */
+.strength{
+    width:100%;
+    height:8px;
+    background:#ffffff40;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+#strengthBar{
+    width:0%;
+    height:100%;
+    background:red;
+    transition:0.4s;
+}
+
+/* Dashboard */
+.dashboard{
+    width:450px;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    color:white;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.dashboard h1{
+    margin-bottom:20px;
+}
+
+.dashboard p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.logout-btn{
+    width:180px;
+    height:45px;
+    border:none;
+    border-radius:10px;
+    background:#fff;
+    color:#764ba2;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.logout-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:500px){
+
+.form-box{
+    width:100%;
+    padding:30px 20px;
+}
+
+.dashboard{
+    width:100%;
+    margin:20px;
+}
+
+.form-box h2{
+    font-size:28px;
+}
+
+.btn{
+    font-size:16px;
+}
+
+}
